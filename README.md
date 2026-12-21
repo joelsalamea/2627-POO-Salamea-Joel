@@ -12,13 +12,13 @@ Programa básico en Python que representa un libro mediante una clase con atribu
 
 - Archivo: [`parcial 1/semana 2/tarea_semana_2.py`](parcial%201/semana%202/tarea_semana_2.py)
 
-## Ejecución
+#### Semana 3 - Comparación de técnicas de programación
 
-Desde la raíz del repositorio:
+Comparación práctica entre Programación Tradicional y Programación Orientada a Objetos mediante un sistema de gestión de mascotas.
 
-```bash
-python "parcial 1/semana 2/tarea_semana_2.py"
-```
+- Documentación: [`parcial 1/semana 3/README.md`](parcial%201/semana%203/README.md)
+- Programación tradicional: [`tradicional.py`](parcial%201/semana%203/programacion_tradicional/tradicional.py)
+- Programación orientada a objetos: [`main.py`](parcial%201/semana%203/programacion_poo/main.py) y [`mascota.py`](parcial%201/semana%203/programacion_poo/mascota.py)
 
 ## Conceptos aplicados
 
@@ -28,3 +28,4 @@ python "parcial 1/semana 2/tarea_semana_2.py"
 - Métodos
 - Creación de múltiples objetos
 - Condiciones y salida por consola
+- Comparación entre funciones y clases
