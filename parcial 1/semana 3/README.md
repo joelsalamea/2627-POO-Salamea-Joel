@@ -18,6 +18,8 @@ python "parcial 1/semana 3/programacion_tradicional/tradicional.py"
 
 La carpeta `programacion_poo` contiene una solución basada en una clase llamada `Mascota`. Se crean dos objetos y se ejecutan sus métodos `mostrar_informacion()` y `hacer_sonido()`.
 
+- Documentación de esta implementación: [`programacion_poo/README.md`](programacion_poo/README.md)
+
 ### Ejecución
 
 ```bash
